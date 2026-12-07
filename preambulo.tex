@@ -60,16 +60,12 @@
 % ---------------------------------------------------------------
 % VOZ 2 — AYUDAS DE LECTURA (notas al pie, en español)
 % ---------------------------------------------------------------
-% \glosa[lema]{palabra del texto}{traducción; nota breve}
-%   Glosa solo la primera vez en cada capítulo. scripts/glosario.py
-%   recoge estas glosas y regenera glosario.tex.
-\NewDocumentCommand{\glosa}{o m m}{%
-  #2\footnote{\foreignlanguage{spanish}{%
-    \textbf{\foreignlanguage{french}{#2}}%
-    \IfValueT{#1}{\ (\textit{\foreignlanguage{french}{#1}})}: #3}}}
+% El texto de Pothier va en formato interlineal (ver más abajo); el
+% vocabulario está debajo de cada palabra y las notas al pie quedan para la
+% gramática, los falsos amigos y las paráfrasis (@nota en la fuente .txt).
 % Nota gramatical o de lectura que no glosa una palabra concreta
 \newcommand{\gram}[1]{\footnote{\foreignlanguage{spanish}{#1}}}
-% Etiqueta para falsos amigos, dentro de una glosa
+% Etiqueta para falsos amigos, dentro de una nota o del glosario
 \newcommand{\falsoamigo}{\textbf{\textcolor{red!60!black}{falso amigo}}}
 % \citalatina{texto}{traducción}: cita latina con traducción breve en nota
 \newcommand{\citalatina}[2]{\foreignlanguage{latin}{#1}\footnote{%
@@ -94,6 +90,25 @@
   \ignorespaces}
 % Pasaje ilegible en el escaneo (anotar también en ESTADO.md)
 \newcommand{\ilegible}[1]{{\color{red!70!black}[\textit{ilegible:}~#1]}}
+
+% ---------------------------------------------------------------
+% TEXTO INTERLINEAL (lo genera scripts/interlineal.py)
+% ---------------------------------------------------------------
+% \il{francés}{español}: palabra de Pothier con su traducción debajo
+\newcommand{\iltrad}[1]{{\fontsize{7}{8}\selectfont\sffamily\color{ayuda}%
+  \foreignlanguage{spanish}{#1}}}
+\newcommand{\il}[2]{\mbox{\begin{tabular}[t]{@{}c@{}}%
+  #1\\[-3.2pt]\iltrad{#2}\end{tabular}}}
+% \ilnota: igual, con llamada de nota (el texto va en \footnotetext)
+\newcommand{\ilnota}[2]{\mbox{\begin{tabular}[t]{@{}c@{}}%
+  #1\footnotemark\\[-3.2pt]\iltrad{#2}\end{tabular}}}
+% Manchette con su traducción
+\newcommand{\manchetteil}[2]{\manchette{#1\par\smallskip
+  {\upshape\sffamily\scriptsize\color{ayuda}\foreignlanguage{spanish}{#2}}}}
+% Párrafo interlineal: sin justificar, con aire entre líneas
+\newenvironment{parrafoil}{\par\raggedright\setlength{\parindent}{1.2em}%
+  \setlength{\lineskip}{5pt}\setlength{\lineskiplimit}{4pt}%
+  \setlength{\parskip}{4pt}}{\par}
 
 % ---------------------------------------------------------------
 % VOZ 3 — COMENTARIO (recuadro tenue, en español)
@@ -143,10 +158,11 @@
 \fancypagestyle{plain}{\fancyhf{}\fancyfoot[C]{\small\thepage}}
 
 \setlength{\parindent}{1.2em}
+\raggedbottom   % las líneas interlineales tienen alturas distintas
 \frenchspacing
 
 % ---------------------------------------------------------------
-% Glosario (glosario.tex lo genera scripts/glosario.py)
+% Glosario (glosario.tex lo genera scripts/interlineal.py)
 % ---------------------------------------------------------------
 % \entrada{lema}{traducción}{capítulos}
 \newcommand{\entrada}[3]{\par\noindent\hangindent=1em

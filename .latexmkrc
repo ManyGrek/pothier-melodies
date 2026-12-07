@@ -3,4 +3,4 @@ $pdf_mode = 4;          # lualatex
 $out_dir  = 'build';
 $aux_dir  = 'build';
 $lualatex = 'lualatex -interaction=nonstopmode -file-line-error -shell-escape %O %S';
-@default_files = ('main.tex', 'paralela.tex', 'interlineal.tex');
+@default_files = ('main.tex', 'paralela.tex');

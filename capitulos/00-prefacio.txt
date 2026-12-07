@@ -1,0 +1,698 @@
+% capitulos/00-prefacio.txt — FUENTE de las páginas preliminares y del Préface.
+% Formato interlineal: ver la cabecera de scripts/interlineal.py.
+% Préface: págs. 3–7 del libro = PDF 9–13 (numeración propia: PDF − 6).
+% Transcripción cotejada con las imágenes a 300 dpi. Ninguna errata del autor
+% afecta al Prefacio (las de «page 1» y «page 3» son del capítulo I).
+% El Prefacio está entero en cursiva en el original; aquí va en redonda, y lo
+% que el original pone en redonda va con \emph.
+% Se eliminan los guiones de fin de línea; se conservan los de la ortografía de
+% 1880 (très-rares, non-seulement…).
+% p. 3 «la philosophie. la» y p. 4 «cution. dans»: el signo impreso parece un
+% punto; por el sentido es coma y se transcribe como coma.
+% p. 4 «Il eut fallu» (sin circunflejo) y «excite» (presente histórico): tal cual.
+
+% ================================================ PÁGINAS PRELIMINARES
+@latex
+\chapter*{\foreignlanguage{spanish}{Páginas preliminares}}
+\addcontentsline{toc}{chapter}{\foreignlanguage{spanish}{Páginas preliminares}}
+\markboth{Páginas preliminares}{Páginas preliminares}
+
+\begin{center}
+\includegraphics[width=.78\linewidth]{facsimiles/portada.jpg}\\[1mm]
+{\scriptsize\sffamily\color{marcapag}[Portada, facsímil · PDF 5. Los sellos
+de biblioteca son posteriores]}
+\end{center}
+
+\begin{comentario}[La portada]
+\foreignlanguage{french}{\textit{Les Mélodies grégoriennes d’après la
+tradition, par le Rév. Père Dom Joseph Pothier, moine bénédictin de l’abbaye
+de Solesmes, de la Congrégation de France. Tournay, Imprimerie liturgique de
+Saint Jean l’Évangéliste, Desclée Lefebvre et Cie. En l’an de grâce
+M.DCCC.LXXX. — Tous droits réservés.}}\par\smallskip
+
+\textit{D’après la tradition}: «según la tradición». El título ya es un
+programa: Pothier no presenta un método propio, sino lo que, según él,
+transmiten los manuscritos. \textit{Tournay} es la grafía antigua de Tournai
+(Bélgica), sede de la casa Desclée. El grabado (la Virgen con el Niño entre
+ángeles músicos: órgano portátil, viola, salterio, laúd, arpa) y la letra
+gótica pertenecen a la estética neogótica de la imprenta.
+\end{comentario}
+
+\clearpage
+\pagorig[6]{—}%
+\vspace*{25mm}
+\begin{center}
+\begin{minipage}{.9\linewidth}
+\rule{\linewidth}{0.3pt}\par\smallskip
+\itshape Je cherche partout ce que l’on pensait, ce que l’on faisait,
+ce que l’on aimait dans l’Eglise aux âges de foi.\par
+\hfill\upshape Dom Guéranger.\par
+\smallskip\rule{\linewidth}{0.3pt}
+\end{minipage}
+\end{center}
+\begin{otherlanguage}{spanish}
+\noindent{\sffamily\small\color{ayuda}\textbf{Ayuda de lectura.} «Busco por
+todas partes lo que se pensaba, lo que se hacía, lo que se amaba en la Iglesia
+en las épocas de fe.» \foreignlanguage{french}{\textit{l’on}} =
+\foreignlanguage{french}{\textit{on}} (sujeto impersonal, ‘se’); la
+\textit{l’} es solo eufónica, frecuente tras \textit{que}, \textit{si},
+\textit{où}. \foreignlanguage{french}{\textit{Eglise}} sin tilde: en 1880 era
+habitual no acentuar las mayúsculas (hoy \foreignlanguage{french}{\textit{Église}}).
+Pothier no indica de qué obra de Guéranger procede la frase.\par}
+\end{otherlanguage}
+
+\clearpage
+\pagorig[7]{—}%
+\vspace*{8mm}
+\begin{center}
+\begin{otherlanguage}{latin}
+\small\addfontfeatures{LetterSpace=5}%
+\renewcommand{\arraystretch}{1.5}%
+\begin{tabular}{c}
+BONUS SIS LIBELLO HUIC\\
+PATER ALME DULCISQUE MAGISTER\\
+{\normalsize BENEDICTE}\\
+CENTENARII TUI JUBILÆI GAUDIIS DICATO\\
+QUOD BIS SEPTENIS ABHINC SÆCULIS\\
+FELIX TE NURSIA GENUIT\\
+ORDINI CŒNOBITARUM NORMAM VITÆ\\
+MUNDO SALUTIS PRÆSIDIUM\\
+UNDE MERITO EXHILARANTUR ANIMI\\
+SOLEMNIA AGUNTUR SOLVUNTUR VOTA\\
+% En el escaneo hay dos marcas de imprenta (material de espaciado que
+% manchó) entre AFFULGET y UTIQUE y entre SPES y DE; no son letras.
+AFFULGET UTIQUE SPES DE CŒLO\\
+TE AUSPICE TE DOCTORE TE DUCE\\
+ADHUC DIES VIDENDI BONOS\\
+UT CHRISTI NIL AMORI NIL LAUDI PRÆPONATUR\\
+PSALLENTIUM VOCI MENS CONCORDET\\
+VOX MENTI\\
+ET CHORIS PER ORBEM RESONANTIBUS\\
+GREGORIANA MODULAMINA\\
+TEMPORIBUS NOVIS ANTIQUA REFLORESCAT ÆTAS
+\end{tabular}
+\end{otherlanguage}
+\end{center}
+
+\begin{otherlanguage}{spanish}
+\noindent{\sffamily\small\color{ayuda}\textbf{Latín (traducción breve).}
+«Sé propicio a este librito, padre bondadoso y dulce maestro Benito, dedicado
+a las alegrías de tu jubileo centenario, porque hace dos veces siete siglos la
+dichosa Nursia te dio a luz: norma de vida para la orden de los cenobitas,
+baluarte de salvación para el mundo. Por eso con razón se alegran los ánimos,
+se celebran solemnidades, se cumplen votos; brilla, en verdad, una esperanza
+venida del cielo: bajo tus auspicios, con tu enseñanza y tu guía, aún hemos de
+ver días buenos, en que nada se anteponga al amor ni a la alabanza de Cristo,
+la mente concuerde con la voz de los que salmodian y la voz con la mente, y,
+resonando por todo el orbe los coros con las melodías gregorianas, en tiempos
+nuevos reflorezca la edad antigua.»\par}
+\end{otherlanguage}
+
+\begin{comentario}[La dedicatoria]
+El libro se dedica a san Benito en el jubileo de 1880: «dos veces siete
+siglos» son los 1400 años de su nacimiento, que la tradición sitúa en 480. La
+inscripción está tejida con frases de la Regla de san Benito:
+\foreignlanguage{latin}{\textit{nihil amori Christi praeponere}} (RB 4,21) y
+\foreignlanguage{latin}{\textit{ut mens nostra concordet voci nostrae}}
+(RB 19,7), la norma benedictina para el oficio coral. Que la dedicatoria
+culmine en las \foreignlanguage{latin}{\textit{gregoriana modulamina}} une la
+vida monástica con el proyecto del libro: para Pothier el canto es, ante todo,
+oración litúrgica.
+\end{comentario}
+@fin
+
+% ================================================ PRÉFACE
+@latex
+\clearpage
+@fin
+@capitulo Préface. | Préface.
+
+@pag 9 3
+@man Notre époque se reprend à étudier et à aimer le passé. | Nuestra época vuelve a estudiar y a amar el pasado.
+\textsc{La}=La \textsc{restauration}=restauración liturgique=litúrgica dont=cuyo
+@nota \textbf{\foreignlanguage{french}{dont}}: pronombre relativo que equivale a \textit{de} + antecedente: «cuyo alcance señalaba Pío IX»
+@glosa dont = del cual, cuya
+le=el glorieux=glorioso Pape=Papa Pie=Pío IX.=IX signalait=señalaba la=el portée=alcance
+@nota \textbf{\foreignlanguage{french}{portée}}: en música, \textit{la portée} es también el pentagrama
+@glosa portée = alcance
+dans=en les=los éloges=elogios
+@glosa éloge = \textit{éloges}: elogios
+solennels=solemnes décernés=otorgados
+@glosa décerner = \textit{décernés}: otorgados, tributados
+par=por lui=él au=en_el nom=nombre de=de l’Eglise=la_Iglesia à=a Dom=Dom Guéranger,=Guéranger le=el
+vaillant=valiente
+@glosa vaillant = valiente, esforzado
+promoteur=promotor d’un=de_un si=tan heureux=feliz mouvement,=movimiento devait=debía produire=producir en_effet=en_efecto des=unos résultats=resultados
+considérables=considerables et=y multiples.=múltiples Ce=Este retour=retorno inespéré=inesperado
+@glosa inespéré = inesperado
+à=a des=unas traditions=tradiciones déjà=ya plus=más de=de dix=diez fois=veces séculaires,=seculares
+@nota \textbf{\foreignlanguage{french}{séculaires}}: \textit{dix fois séculaires} = de más de mil años. \textit{Séculaire} quiere decir ‘que tiene siglos’, no ‘laico’
+@glosa séculaires = seculares, de siglos
+eut=tuvo
+@nota \textbf{\foreignlanguage{french}{eut}}: \textit{passé simple} de \textit{avoir}, el pasado propio de la narración escrita. Lo verás a menudo: \textit{fut} ‘fue’, \textit{eut} ‘tuvo’, terminaciones \textit{-a}, \textit{-èrent}
+@glosa avoir = \textit{eut}: tuvo
+entre=entre autres=otras conséquences,=consecuencias et=y celle-ci=esta n’est=no_es pas la=la moins=menos importante,=importante
+d’engager=de_mover
+@nota \textbf{\foreignlanguage{french}{engager}}: \falsoamigo: no es ‘engañar’
+@glosa engager = mover a, inducir a (\falsoamigo)
+ou=o au_moins=al_menos d’exciter=de_estimular davantage=más
+@glosa davantage = más, todavía más
+les=los esprits=espíritus à=a étudier=estudiar les=las institutions=instituciones d’un=de_un passé=pasado avec=con lequel,=el_cual
+@glosa avec lequel = con el cual
+dans=en le=el domaine=ámbito
+@glosa domaine = ámbito, terreno
+des=de_las arts=artes comme=como dans=en celui=el
+@nota \textbf{\foreignlanguage{french}{celui}}: pronombre demostrativo: \textit{celui de la science} = el de la ciencia
+@glosa celui = el (de)
+de=de la=la science,=ciencia on=se avait=había plus=más ou=o moins=menos rompu,=roto
+@nota \textbf{\foreignlanguage{french}{rompu}}: participio de \textit{rompre}
+@glosa rompre = \textit{rompu}: roto
+au=con_un grand=gran détriment=perjuicio
+@glosa détriment = perjuicio
+du=del vrai=verdadero progrès.=progreso
+@nota Paráfrasis: «…a estudiar las instituciones de un pasado con el que, tanto en las artes como en la ciencia, se había roto más o menos, con gran perjuicio del verdadero progreso».
+Et=Y de_fait=de_hecho
+@glosa de fait = de hecho
+nous=nosotros voyons,=vemos par=por une=una coïncidence=coincidencia providentielle,=providencial l’art=el_arte chrétien,=cristiano la=la littérature=literatura
+chrétienne,=cristiana disons=digamos tout,=todo
+@glosa disons tout = digámoslo todo, en una palabra (imperativo de 1.ª persona plural)
+la=la philosophie=filosofía chrétienne,=cristiana c’est-à-dire,=es_decir la=la philosophie,=filosofía la=la littérature=literatura et=y l’art=el_arte
+traditionnels,=tradicionales de_toutes_parts=por_todas_partes
+@glosa de toutes parts = por todas partes
+mieux=mejor étudiés,=estudiados mieux=mejor appréciés,=apreciados
+@glosa apprécier = \textit{appréciés}: apreciados, valorados
+cultivés=cultivados avec=con un=un véritable=verdadero
+@glosa véritable = verdadero
+amour=amor et=y un=un succès=éxito chaque=cada jour=día croissant.=creciente
+@glosa croissant = creciente
+
+@man Restauration du chant grégorien. | Restauración del canto gregoriano.
+\textsc{L’art}=El_arte musical,=musical qui=que touche=toca de_si_près=tan_de_cerca
+@glosa de si près = tan de cerca
+à=a la=la liturgie,=liturgia a=ha naturellement=naturalmente profité=aprovechado de=de cette=esta sorte=suerte de=de
+renaissance,=renacimiento où,=en_el_que sans=sin mépriser=despreciar
+@glosa mépriser = despreciar
+les=las conquêtes=conquistas
+@glosa conquête = \textit{conquêtes}: conquistas, logros
+de=de l’âge=la_edad moderne,=moderna on=se va=va demander=a_pedir
+@nota \textbf{\foreignlanguage{french}{va demander}}: aquí \textit{aller} + infinitivo indica un desplazamiento real, no futuro
+@glosa aller demander = \textit{va demander}: se acude a pedir
+aux=a_las âges=edades antérieurs=anteriores les=los secrets=secretos que=que l’on=se avait=había laissé=dejado perdre.=perder
+@glosa laissé perdre = dejado perder
+Aussi,=por_eso
+@nota \textbf{\foreignlanguage{french}{Aussi}}: al comienzo de la frase y seguido de inversión, \textit{aussi} no significa ‘también’
+@glosa Aussi = por eso, así pues
+quand=cuando le=el chant=canto grégorien=gregoriano est=ha venu=venido reprendre=a_retomar possession=posesión
+@glosa reprendre possession = volver a tomar posesión
+de=de nos=nuestras Eglises=iglesias de=de France,=Francia avec=con les=los textes=textos augustes=augustos
+@glosa auguste = \textit{augustes}: augustos, venerables
+dont=de_los_que il=él est=es le=el complément=complemento naturel,=natural s’est-on=se_ha
+@nota Inversión del sujeto tras \textit{aussi}: \textit{s’est-on préoccupé} = \textit{on s’est préoccupé}, «se procuró».
+tout_de_suite=enseguida
+@glosa tout de suite = enseguida
+préoccupé=procurado
+@nota \textbf{\foreignlanguage{french}{préoccupé}}: \textit{se préoccuper de} + infinitivo = procurar, ocuparse de
+@glosa se préoccuper de = \textit{préoccupé}: preocupado por
+de=de l’avoir=tenerlo le=lo meilleur=mejor possible,=posible c’est-à-dire=es_decir le=lo plus=más conforme=conforme possible=posible
+à=a la=la tradition,=tradición à=a saint=san Grégoire.=Gregorio Des=unos études=estudios en=en ce=este
+sens=sentido se_sont=se_han immédiatement=inmediatamente faites=hecho de=desde différents=diferentes côtés;=lados
+@glosa côté = \textit{côtés}: lados
+études=estudios consciencieuses,=concienzudos
+@glosa consciencieux = \textit{consciencieuses}: concienzudos
+qui=que cependant=sin_embargo
+@glosa cependant = sin embargo
+ne=no pouvaient=podían être=ser complètes=completos qu’avec=sino_con le=el temps.=tiempo
+@nota \textit{ne … que} = solo: «que, sin embargo, solo con el tiempo podían ser completos». Muy frecuente en Pothier.
+Le=El principe=principio sur=sobre lequel=el_cual on=uno devait=debía s’appuyer=apoyarse
+@glosa s’appuyer = apoyarse
+avait=había été=sido posé=planteado et=y formulé=formulado par=por Dom=Dom Guéranger=Guéranger lui-même;=él_mismo à_savoir=a_saber
+@glosa à savoir = a saber
+que=que ``lorsque=cuando
+@glosa lorsque = cuando
+des=unos manuscrits=manuscritos différents=diferentes d’époque=de_época et=y de=de pays=país s’accordent=concuerdan
+@glosa s’accorder = \textit{s’accordent}: concuerdan, coinciden
+sur=en une=una version,=versión on=se peut=puede affirmer=afirmar qu’on=que_se a=ha retrouvé=recuperado
+@glosa retrouver = \textit{retrouvé}: reencontrado, recuperado
+la=la phrase=frase grégorienne.''=gregoriana
+
+@comentario Guéranger y la regla de los manuscritos
+Dom Prosper Guéranger (1805–1875) restableció la vida benedictina en
+Solesmes en 1833 y fue el gran promotor, en Francia, de la vuelta a la
+liturgia romana frente a las liturgias «neogalicanas» de los siglos XVII y
+XVIII (Pothier las llamará en la p.\,5 \foreignlanguage{french}{\textit{la
+révolution liturgique des deux derniers siècles}}). Los «elogios solemnes» de
+Pío IX remiten al breve con que el papa honró a Guéranger tras su muerte.
+
+La frase entre comillas es el principio metodológico de todo el libro: cuando
+manuscritos de épocas y regiones distintas concuerdan, la lectura común es la
+original. Es el mismo razonamiento de la crítica textual de los clásicos
+aplicado a las melodías. Solesmes lo llevó a la práctica a gran escala con la
+\foreignlanguage{french}{\textit{Paléographie musicale}} (desde 1889), que
+publicaba en facsímil manuscritos de distintas tradiciones para compararlos.
+@fin
+
+@pag 10 4
+\textsc{Les}=Los \textsc{études}=estudios sur=sobre le=el chant=canto grégorien=gregoriano se_trouvèrent=se_vieron
+@glosa se trouver = \textit{se trouvèrent}: se vieron, resultaron (\textit{passé simple})
+de_bonne_heure=muy_pronto
+@glosa de bonne heure = pronto, tempranamente
+puissamment=poderosamente
+@glosa puissamment = poderosamente
+aidées=ayudados
+@glosa aider = \textit{aidées}: ayudados
+par=por la=la reproduction=reproducción en=en \emph{fac_simile}=facsímil de=del l’Antiphonaire=Antifonario de=de S.=San Gall,=Gall
+@man Antiphonaires de S. Gall et de Montpellier. | Antifonarios de San Gall y de Montpellier.
+et=y par=por la=el découverte=descubrimiento
+@glosa découverte = descubrimiento
+de=del l’Antiphonaire=Antifonario de=de Montpellier,=Montpellier mise_à_profit=aprovechado
+@nota \textbf{\foreignlanguage{french}{mise à profit}}: \textit{mettre à profit} = sacar provecho de
+@glosa mettre à profit = \textit{mise à profit}: aprovechada
+pour=para l’édition=la_edición du=del Graduel=Gradual Rémo-Cambrésien.=de_Reims_y_Cambrai Nous=(nosotros) signalons=mencionamos
+@glosa signaler = \textit{signalons}: señalamos, mencionamos
+ici=aquí ces=estas deux=dos publications=publicaciones tant=tanto
+@glosa tant … que = \textit{tant}: \textit{tant pour … qu’à cause de} = tanto por … como por
+pour=por leur=su importance=importancia particulière,=particular qu’à_cause=como_a_causa des=de_las félicitations=felicitaciones
+@glosa félicitation = \textit{félicitations}: felicitaciones, parabienes
+dont=de_las_que l’une=la_una et=y l’autre=la_otra furent=fueron
+@glosa être = \textit{furent}: fueron (\textit{passé simple} de \textit{être})
+l’objet=objeto de_la_part=de_parte du=del Souverain=Soberano Pontife.=Pontífice Le=El bref=breve
+@nota \textbf{\foreignlanguage{french}{bref}}: como adjetivo, ‘breve’
+@glosa bref = breve (documento pontificio)
+de=de Pie=Pío IX.=IX aux=a_los éditeurs=editores des=de_los livres=libros de=de Reims=Reims et=y
+Cambrai=Cambrai était=era surtout=sobre_todo
+@glosa surtout = sobre todo
+un=un encouragement=estímulo précieux,=precioso et=y
+@man Commission rémo-cambrésienne. | Comisión de Reims y Cambrai.
+nous=(nosotros) oserons=nos_atreveremos_a
+@glosa oser = \textit{oserons}: nos atreveremos a (futuro de \textit{oser})
+dire=decir spécialement=especialmente mérité;=merecido
+@glosa mérité = merecido
+car=pues par=por ces=estos livres,=libros aussitôt=enseguida
+@glosa aussitôt = inmediatamente
+acceptés=aceptados dans=en un=un grand=gran nombre=número de=de Diocèses,=diócesis l’œuvre=la_obra
+@glosa œuvre = obra
+d’une=de_una restauration=restauración sérieuse=seria du=del chant=canto de=de saint=san Grégoire=Gregorio recevait=recibía une=una
+première=primera application=aplicación pratique,=práctica encore=todavía incomplète,=incompleta sans_doute,=sin_duda
+@nota \textbf{\foreignlanguage{french}{sans doute}}: aquí concesivo: ‘es verdad que…, pero’
+@glosa sans doute = sin duda
+mais=pero marquant=marcando déjà=ya un=un immense=inmenso progrès.=progreso Le=El défaut,=defecto
+@glosa défaut = defecto, falla
+ou=o si=si l’on=uno veut,=quiere l’imperfection=la_imperfección de=de cette=esta édition,=edición qui=que donnait=daba
+cependant=sin_embargo la=la note=nota musicale=musical de=de saint=san Grégoire=Gregorio avec=con une=una fidélité=fidelidad
+à_peu_près=casi
+@glosa à peu près = casi
+irréprochable,=irreprochable
+@glosa irréprochable = intachable
+c’est=es que=que tout_en=a_la_vez_que apprenant=enseñaba
+@nota \textbf{\foreignlanguage{french}{apprenant}}: \textit{apprendre qqch.\ à qqn} = enseñar algo a alguien
+@glosa apprendre = \textit{apprenant}: enseñando
+aux=a_los chantres=cantores
+@glosa chantre = \textit{chantres}: cantores del coro
+à=a varier=variar le=el mouvement=movimiento de=de la=la mélodie=melodía et=y à=a sortir=salir
+des=de_los habitudes=hábitos de=de lourd=pesado
+@glosa lourd = pesado
+martellement=martilleo
+@glosa martellement = martilleo: cantar cada nota golpeada y con el mismo peso
+qui=que avaient=habían dénaturé=desnaturalizado
+@glosa dénaturer = \textit{dénaturé}: desnaturalizado
+et=y comme=como écrasé=aplastado
+@glosa écraser = \textit{écrasé}: aplastado
+la=la phrase=frase musicale,=musical elle=ella n’offre=no_ofrece elle-même=ella_misma qu’une=más_que_una suite=sucesión
+@glosa suite = serie, sucesión
+irrégulière=irregular de=de notes=notas longues=largas ou=o brèves,=breves
+@glosa bref, brève = \textit{brèves}: breves
+d’où=de_donde
+@glosa d’où = de donde
+ne=no se=se dégage=desprende
+@glosa se dégager = \textit{dégage}: se desprende
+trop=demasiado souvent=a_menudo qu’un=más_que_un rhythme=ritmo
+@nota \textbf{\foreignlanguage{french}{rhythme}}: grafía antigua de \textit{rythme}
+@glosa rhythme = ritmo
+incomplet=incompleto et=y saccadé.=entrecortado
+@glosa saccadé = entrecortado, a sacudidas
+Il_eut_fallu,=habría_hecho_falta
+@nota \textbf{\foreignlanguage{french}{Il eut fallu}}: pluscuamperfecto de subjuntivo con valor de condicional. Hoy se escribe \textit{il eût fallu}, con circunflejo; el original lo imprime sin él
+@glosa falloir = \textit{Il eut fallu}: habría hecho falta
+en=al reproduisant=reproducir
+@glosa reproduire = \textit{reproduisant}: reproduciendo
+les=las notes=notas du=del manuscrit=manuscrito de=de Montpellier,=Montpellier reproduire=reproducir aussi=también la=la manière=manera
+dont=en_que elles=ellas y=allí
+@nota \textbf{\foreignlanguage{french}{y}}: pronombre adverbial \textit{y}
+@glosa y = allí (= en el manuscrito)
+sont=están groupées.=agrupadas
+@glosa grouper = \textit{groupées}: agrupadas
+
+@comentario Dos fuentes y una edición
+El «Antifonario de San Gall» es el cantatorio de San Gall (siglo X), con
+neumas sin pauta, publicado en facsímil por el jesuita Louis Lambillotte
+en 1851. El «Antifonario de Montpellier» es el tonario de Saint-Bénigne de
+Dijon (siglo XI), hallado en 1847 por Félix Danjou en la Facultad de Medicina
+de Montpellier: escribe cada melodía dos veces, con neumas y con letras
+alfabéticas, así que permite leer las alturas con seguridad. De ahí que
+Pothier diga que la edición de Reims y Cambrai daba «la nota» de san Gregorio
+con fidelidad.
+
+Su objeción es otra, y anuncia todo el libro: esa edición copió las alturas,
+pero no la \emph{agrupación} de las notas en neumas; las imprimió como notas
+sueltas, largas o breves. Para Pothier el ritmo nace del grupo neumático. Es
+la razón por la que, en los libros de Solesmes que el lector usa, los neumas
+se conservan como unidades gráficas.
+@fin
+
+@man Théorie véritable de l’exécution du plain-chant. | Teoría verdadera de la ejecución del canto llano.
+\textsc{Toutefois}=sin_embargo
+@glosa toutefois = sin embargo, no obstante
+l’impulsion=el_impulso était=estaba donnée=dado et=y le=el mouvement=movimiento excite=suscita
+@nota \textbf{\foreignlanguage{french}{excite}}: Presente histórico: el autor cuenta en presente lo ocurrido en 1860 (de ahí luego \textit{soit posée}, \textit{se trouve résolue})
+@glosa exciter = \textit{excite}: suscita, despierta
+alors=entonces assez=bastante d’intérêt,=interés pour_qu’en=para_que_en 1860,=1860 au=en_el congrès=congreso
+@glosa congrès = congreso
+musical=musical de=de Paris,=París la=la question=cuestión du=del plain-chant=canto_llano
+@glosa plain-chant = canto llano: el gregoriano tal como se cantaba en el siglo XIX
+soit=sea
+@nota \textbf{\foreignlanguage{french}{soit}}: subjuntivo de \textit{être}, exigido por \textit{pour que} ‘para que’
+@glosa être = \textit{soit}: sea
+posée,=planteada et=y se_trouve=quede résolue,=resuelta
+@glosa résoudre = \textit{résolue}: resuelta
+en_ce_qui_touche=en_lo_que_toca_a
+@glosa toucher = \textit{touche}: \textit{en ce qui touche} = en lo que atañe a
+les=los principes=principios d’exécution,=de_ejecución dans=en le=el sens=sentido du=de_la mémoire=memoria
+@nota \textbf{\foreignlanguage{french}{mémoire}}: \falsoamigo: \textit{le mémoire} (masc.) = el informe; \textit{la mémoire} (fem.) = la memoria, facultad de recordar
+@glosa mémoire = informe, memoria escrita presentada a una institución (\falsoamigo)
+présenté=presentada sur=sobre ce=este sujet=asunto capital=capital par=por M.=el_señor le Chanoine=canónigo
+@glosa Chanoine = canónigo
+Gontier=Gontier du=de Mans.=Le_Mans Ami=amigo de=de Dom=Dom Guéranger,=Guéranger M.=el_señor Gontier=Gontier avait=había
+remarqué=observado
+@nota \textbf{\foreignlanguage{french}{remarqué}}: \falsoamigo: no es ‘remarcar’
+@glosa remarquer = \textit{remarqué}: notado, observado (\falsoamigo)
+comment=cómo l’illustre=el_ilustre Abbé=abad
+@nota \textbf{\foreignlanguage{french}{Abbé}}: Pero \textit{M. l’abbé Bonhomme}, con minúscula y tratamiento, es un título de cualquier sacerdote secular, no de un abad
+@glosa Abbé = abad (aquí, Guéranger, abad de Solesmes)
+avait=había su=sabido donner=dar dans=en son=su monastère=monasterio aux=a_las Mélodies=melodías grégoriennes=gregorianas un=un
+accent,=acento un=un rhythme=ritmo que=que personne=nadie ne=no semblait=parecía soupçonner.=sospechar
+@glosa soupçonner = sospechar, imaginar
+Il_y_avait=había là=allí comme=como une=una révélation.=revelación En réfléchissant=reflexionando
+@glosa réfléchir = \textit{réfléchissant}: reflexionando
+d’un_autre_côté=por_otra_parte sur=sobre l’allure=el_aire
+@nota \textbf{\foreignlanguage{french}{allure}}: en música, el movimiento y carácter de una melodía
+@glosa allure = andar, aire
+@pag 11 5
+naturelle=natural et=y chantante=cantable
+@glosa chantante = cantable, melodiosa
+que=que certaines=ciertas mélodies=melodías demeurées=que_siguieron
+@nota \textbf{\foreignlanguage{french}{demeurées}}: \textit{demeurer} = permanecer
+@glosa demeurer = \textit{demeurées}: que habían permanecido
+populaires,=populares comme=como le=el \emph{Credo},=Credo le=el \emph{Gloria}=Gloria etc.=etc. avaient=habían toujours=siempre conservée=conservado
+@glosa conserver = \textit{conservée}: conservado (en femenino porque concuerda con \textit{l’allure})
+``comme=como des=unos débris=restos
+@glosa débris = restos
+sauvés=salvados
+@glosa sauver = \textit{sauvés}: salvados
+du=del naufrage=naufragio
+@glosa naufrage = naufragio
+des=de_los vrais=verdaderos principes,''=principios
+@nota Paráfrasis: «Reflexionando, por otra parte, sobre el aire natural y cantable que ciertas melodías que seguían siendo populares, como el Credo o el Gloria, habían conservado siempre “como restos salvados del naufragio de los verdaderos principios”, el juicioso autor…»
+le=el judicieux=juicioso
+@glosa judicieux = juicioso, sensato
+auteur=autor du=de_la mémoire=memoria en_question=en_cuestión s’était=se_había demandé=preguntado si=si cette=esta routine=rutina
+@glosa routine = rutina: aquí, la práctica heredada, sin teoría
+n’était=no_era pas en_réalité=en_realidad un=un reste=resto
+@glosa reste = resto
+précieux=precioso du=del passé,=pasado un=un écho,=eco sans_doute=sin_duda affaibli,=debilitado
+@glosa affaiblir = \textit{affaibli}: debilitado
+mais=pero véritable=verdadero de=de la=la tradition=tradición grégorienne.=gregoriana Ressaisissant=retomando
+@glosa ressaisir = \textit{Ressaisissant}: volviendo a asir, recuperando
+là=allí le=el fil=hilo
+@glosa fil = hilo
+rompu=roto et=y s’aidant=ayudándose
+@glosa s’aider de = \textit{s’aidant}: valiéndose (de)
+des=de_los anciens=antiguos auteurs=autores comme=como Hucbald,=Hucbaldo Gui=Guido d’Arezzo,=de_Arezzo Jean=Juan de=de Muris,=Muris
+il=él avait=había mis_au_jour=sacado_a_la_luz
+@nota \textbf{\foreignlanguage{french}{mis au jour}}: ojo: \textit{mettre à jour} = actualizar
+@glosa mettre au jour = \textit{mis au jour}: sacado a la luz, publicado
+une=un Méthode=Método que=que Dom=Dom Guéranger=Guéranger déclara=declaró
+@glosa déclarer = \textit{déclara}: declaró (\textit{passé simple})
+``la=la seule=única théorie=teoría véritable=verdadera de=de l’exécution=la_ejecución du=del chant=canto grégorien.''=gregoriano (Voir=véase
+l’approbation=la_aprobación
+@glosa approbation = aprobación: carta del superior impresa al frente del libro
+imprimée=impresa
+@glosa imprimer = \textit{imprimée}: impresa
+en_tête_de=al_comienzo_de
+@glosa en tête de = al principio de
+la=el \emph{Méthode}=Método \emph{raisonnée}=razonado \emph{de}=de \emph{plain-chant},=canto_llano page=página \textsc{viii}.)=VIII
+
+@comentario Gontier y el ritmo del canto
+El canónigo Gontier, de Le Mans (la diócesis de Solesmes), había publicado
+antes del congreso de 1860 su \foreignlanguage{french}{\textit{Méthode raisonnée de
+plain-chant}}. Su idea central, que Pothier hace suya, es que el canto no
+tiene notas de duración fija: se mueve con la libertad de la palabra
+latina bien pronunciada, guiado por el acento y la frase. Frente a ella, el
+\foreignlanguage{french}{\textit{lourd martellement}} de la p.\,4: notas
+iguales y pesadas, una por golpe, como se cantaba entonces en muchas iglesias.
+Es el origen del llamado «ritmo oratorio» de Pothier.
+
+\textit{Para investigar.} Mocquereau desarrolló después una teoría rítmica
+propia (\foreignlanguage{french}{\textit{Le Nombre musical grégorien}}), con
+el \textit{ictus} y los grupos binarios y ternarios, que el lector conoce por
+el método de Solesmes y que se aparta de Pothier en puntos importantes.
+¿Dónde, exactamente? Y otra pregunta: la semiología de Cardine recuperó
+matices de duración a partir de los neumas de San Gall. ¿Cómo encaja eso con el
+rechazo de Pothier a las \foreignlanguage{french}{\textit{notes longues ou
+brèves}} de Reims-Cambrai, que no son lo mismo que esos matices?
+@fin
+
+\textsc{Au}=en \textsc{milieu}=medio de=de ces=estas discussions,=discusiones pendant_que=mientras non-seulement=no_solo
+@nota \textbf{\foreignlanguage{french}{non-seulement}}: hoy \textit{non seulement}, sin guion
+@glosa non-seulement = no solo
+en=en France,=Francia mais=sino en=en Belgique,=Bélgica en=en Suisse=Suiza et=y en=en Allemagne,=Alemania
+l’esprit=el_espíritu d’investigation=de_investigación se_portait,=se_aplicaba
+@glosa se porter = \textit{se portait}: se dirigía, se aplicaba
+non=no sans=sin succès,=éxito à=a retrouver=recuperar les=las sources=fuentes du=del chant=canto de=de
+S.=san Grégoire,=Gregorio Dom=Dom Guéranger=Guéranger songeait=pensaba
+@glosa songer à = \textit{songeait}: pensaba en, tenía en mente
+à=en une=una réimpression=reimpresión devenue=que_se_había_vuelto indispensable=indispensable pour=para ses=sus monastères,=monasterios du=del Graduel=Gradual
+et=y de=del l’Antiphonaire=Antifonario monastiques,=monásticos dont=cuyos les=los exemplaires=ejemplares
+@glosa exemplaire = \textit{exemplaires}: ejemplares
+sont=son maintenant=ahora très-rares,=rarísimos
+@nota \textbf{\foreignlanguage{french}{très-rares}}: en 1880 \textit{très} se unía al adjetivo con guion
+@glosa très-rares = rarísimos
+et=e incomplets.=incompletos
+@man Circonstances qui ont amené le présent travail. | Circunstancias que han dado lugar al presente trabajo.
+Le=El docte=docto
+@glosa docte = docto, sabio
+Abbé=abad ne=no pensait=creía pas que=que l’on=se pût=pudiera
+@nota \textbf{\foreignlanguage{french}{pût}}: imperfecto de subjuntivo de \textit{pouvoir}, tras \textit{ne pensait pas que}. Tiempo literario, hoy raro
+@glosa pouvoir = \textit{pût}: pudiera
+réimprimer=reimprimir sans=sin une=una révision=revisión sérieuse=seria et=y sans=sin des=unos études=estudios préalables,=previos
+@glosa préalable = \textit{préalables}: previos
+les=los livres=libros qu’avaient=que_habían légués=legado
+@glosa léguer = \textit{légués}: legado
+les=los dix-septième=XVII et=y dix-huitième=XVIII siècles;=siglos
+@nota Inversión del sujeto en la relativa: \textit{les livres qu’avaient légués les dix-septième et dix-huitième siècles} = «los libros que habían legado los siglos XVII y XVIII».
+c’est_pourquoi=por_eso il=él confia=confió
+@glosa confier = \textit{confia}: confió, encargó (\textit{passé simple})
+à=a deux=dos de=de ses=sus religieux=religiosos le=el soin=encargo
+@nota \textbf{\foreignlanguage{french}{soin}}: aquí, ‘el encargo’
+@glosa soin = cuidado
+d’entreprendre=de_emprender auparavant=antes
+@glosa auparavant = antes, previamente
+les=las recherches=investigaciones nécessaires.=necesarias Ces=estas recherches=investigaciones
+@glosa recherche = \textit{recherches}: investigaciones
+faites=hechas sur=sobre les=los manuscrits=manuscritos les_plus=más anciens=antiguos et=y contrôlés=cotejadas
+@glosa contrôler = \textit{contrôlés}: cotejados, verificados
+sur=con de=otros plus=más modernes,=modernos en appliquant=aplicando le=el principe=principio que=que nous=nosotros
+disions=decíamos
+@glosa dire = \textit{disions}: decíamos
+plus_haut=más_arriba avoir_été=haber_sido posé=establecido
+@nota Construcción latinizante: \textit{le principe que nous disions plus haut avoir été posé} = «el principio que, como decíamos antes, había sido establecido».
+par=por Dom=Dom Guéranger,=Guéranger aboutirent=llegaron
+@glosa aboutir à = \textit{aboutirent}: llegaron a, desembocaron en (\textit{passé simple})
+à=a cette=esta conclusion=conclusión : c’est_que=a_saber_que tous=todas les=las morceaux=piezas
+@glosa morceau = \textit{morceaux}: piezas
+du=del Répertoire=repertorio grégorien=gregoriano ont_été=han_sido conservés=conservadas intégralement,=íntegramente très-souvent=muy_a_menudo note=nota pour=por note,=nota
+et=y groupe=grupo par=por groupe,=grupo dans=en les=los manuscrits=manuscritos antérieurs=anteriores au=al seizième=XVI
+siècle,=siglo et=y qu’ils=que_ellas se_retrouvent=se_encuentran même=incluso jusque_dans=hasta_en
+@glosa jusque = \textit{jusque dans}: hasta en
+des=unos imprimés=impresos
+@glosa imprimé = \textit{imprimés}: impresos (libros impresos, frente a los manuscritos)
+comme=como étaient=eran les=los livres=libros en_usage,=en_uso par_exemple,=por_ejemplo à=en Lyon,=Lyon au=en Mans=Le_Mans
+et=y ailleurs,=en_otros_lugares
+@glosa ailleurs = en otras partes
+avant=antes_de la=la révolution=revolución liturgique=litúrgica des=de_los deux=dos derniers=últimos siècles.=siglos Cette=esta
+@pag 12 6
+confirmation=confirmación d’un=de_un fait=hecho déjà=ya constaté=comprobado
+@glosa constater = \textit{constaté}: comprobado
+par=por plusieurs,=varios et=y mis=puesto
+@nota \textbf{\foreignlanguage{french}{mis}}: \textit{mettre en lumière} = poner de relieve
+@glosa mettre en lumière = \textit{mis}: puesto
+particulièrement=particularmente en_lumière=de_relieve par=por M.=el l’abbé=abate Bonhomme,=Bonhomme dans=en ses=sus ``\emph{Principes}=Principios \emph{d’une}=de_una
+\emph{véritable}=verdadera \emph{restauration}=restauración \emph{du}=del \emph{Chant}=canto \emph{grégorien},''=gregoriano ne=no laissait=dejaba aucun=ninguna doute=duda sur=sobre
+le=la parti=decisión à_prendre=que_tomar
+@glosa parti à prendre = la decisión que había que tomar
+: faire=hacer revivre=revivir la=la tradition=tradición grégorienne=gregoriana tant_pour=tanto_en la=la note=nota que_pour=como_en
+l’exécution.=la_ejecución
+@man Conditions d’une restauration complète du chant grégorien. | Condiciones de una restauración completa del canto gregoriano.
+Pour_cela=para_ello il_fallait=era_necesario
+@glosa falloir = \textit{fallait}: hacía falta, era necesario (imperfecto de \textit{il faut})
+aussi=también conserver=conservar l’écriture=la_escritura
+@nota \textbf{\foreignlanguage{french}{écriture}}: aquí, la notación musical, los neumas
+@glosa écriture = escritura
+également=igualmente traditionnelle;=tradicional celle-ci=esta par=por la=la netteté=nitidez
+@glosa netteté = nitidez, claridad
+avec=con laquelle=la_cual sont=están groupés=agrupados les=los sons=sonidos
+@nota Inversión: \textit{avec laquelle sont groupés les sons} = «con la que están agrupados los sonidos». Sujeto de la frase: \textit{celle-ci} (la notación) \dots\ \textit{permet}.
+permet=permite de phraser=frasear
+@glosa phraser = frasear, articular en frases
+le=el chant,=canto et=y de lui=le donner=dar cette=ese allure=aire facile=fácil et=y
+naturelle,=natural si=tan propre=propio à=para
+@glosa propre à = tan apropiada para
+l’expression=la_expresión à_la_fois=a_la_vez douce=dulce et=y animée=animada
+@glosa animer = \textit{animée}: animada, viva
+d’une=de_una louange=alabanza
+@glosa louange = alabanza
+et=y d’une=de_una prière=oración qui,=que comme=como la=la louange=alabanza divine=divina et=y la=la
+prière=oración liturgique,=litúrgica doivent=deben sortir=salir sans=sin apprêt=afectación
+@glosa apprêt = afectación, artificio
+et=y comme=como spontanément=espontáneamente de=de l’abondance=la_abundancia du=del cœur.=corazón
+@nota \textit{de l’abondance du cœur}: eco de Mt 12,34, \textit{ex abundantia cordis os loquitur}, «de la abundancia del corazón habla la boca».
+Un=una mémoire=memoria avait_été=había_sido rédigé=redactada
+@glosa rédiger = \textit{rédigé}: redactado
+en=en ce=este sens=sentido et=y présenté=presentada par=por les=los humbles=humildes fils=hijos et=y
+disciples=discípulos de=de Dom=Dom Guéranger=Guéranger à=a leur=su vénéré=venerado
+@glosa vénérer = \textit{vénéré}: venerado
+père=padre et=y maître,=maestro qui=quien l’approuva=la_aprobó
+@glosa approuver = \textit{approuva}: aprobó (\textit{passé simple})
+entièrement,=por_entero ainsi_que=así_como
+@glosa ainsi que = así como
+le=el résultat=resultado noté=puesto_en_notación
+@glosa noté = puesto en notación musical (no ‘notado’)
+des=de_las recherches=investigaciones entreprises=emprendidas
+@glosa entreprendre = \textit{entreprises}: emprendidas
+par=por ses=sus ordres=órdenes et=y sous=bajo sa=su direction.=dirección Comme=como essai=ensayo
+@glosa essai = ensayo, prueba
+pratique,=práctico avant=antes_de l’impression=la_impresión du=del Graduel=Gradual et=y de=del l’Antiphonaire,=Antifonario quelques=algunos chants=cantos
+pour=para les=las Processions=procesiones furent=fueron lithographiés=litografiados
+@glosa lithographier = \textit{lithographiés}: litografiados
+et=y mis=puestos immédiatement=inmediatamente en_usage.=en_uso Les=las pages=páginas qui=que vont=van suivre=a_seguir et=y
+que=que nous=nosotros offrons=ofrecemos avec=con simplicité=sencillez et=y confiance=confianza
+@glosa confiance = confianza
+aux=a_los amis=amigos de=de la=la sainte=santa liturgie=liturgia et=y du=del chant=canto sacré,=sagrado
+reproduisent=reproducen le=la mémoire=memoria approuvé=aprobada par=por Dom=Dom Guéranger=Guéranger avec=con les=las corrections=correcciones
+et=y additions=añadidos que=que lui-même=él_mismo en_grande_partie=en_gran_parte avait=había indiquées.=indicado
+
+@comentario Los dos monjes y lo que vino después
+Pothier no da nombres, pero la historia de Solesmes los conoce: los «dos
+religiosos» fueron Dom Paul Jausions (muerto en 1870) y el propio Pothier. Así
+que el «memorial» que reproduce este libro es, en buena parte, obra del autor.
+De esas investigaciones salió el \foreignlanguage{latin}{\textit{Liber
+gradualis}} de 1883, impreso también por Desclée; y sobre ese trabajo se
+apoyó la Edición Vaticana (\foreignlanguage{latin}{\textit{Graduale
+Romanum}}, 1908), preparada por una comisión que presidió Pothier. Los libros
+que el lector canta descienden, por tanto, de las páginas que siguen.
+
+\textit{Le Mans}, citado entre los lugares cuyos libros impresos conservaban
+la tradición, es la diócesis de Solesmes, y Gontier era canónigo de su
+catedral.
+@fin
+
+@man Intérêt que doit inspirer le vrai plain-chant à tous les musiciens. | Interés que el verdadero canto llano debe despertar en todos los músicos.
+\textsc{Nous}=(nosotros) \textsc{espérons}=esperamos les=las voir=ver également=igualmente accueillies=acogidas
+@nota \textbf{\foreignlanguage{french}{accueillies}}: \textit{les voir accueillies} = verlas acogidas (\textit{les} = las páginas)
+@glosa accueillir = \textit{accueillies}: acogidas
+avec=con intérêt=interés et=y bienveillance=benevolencia
+@glosa bienveillance = benevolencia
+par=por les=los musiciens=músicos profanes=profanos
+@nota \textbf{\foreignlanguage{french}{profanes}}: sin matiz despectivo
+@glosa profane = \textit{profanes}: profanos: aquí, ‘no eclesiásticos’, de la música secular
+eux-mêmes,=mismos par=por ceux=aquellos surtout=sobre_todo qui=que estiment=piensan
+@glosa estimer = \textit{estiment}: consideran, juzgan
+que=que la=la musique=música moderne=moderna a_besoin=necesita
+@glosa avoir besoin de = necesitar
+d’être=ser régénérée,=regenerada
+@glosa régénérer = \textit{régénérée}: regenerada
+retrempée=templada_de_nuevo
+@nota \textbf{\foreignlanguage{french}{retrempée}}: revigorizada
+@glosa retremper = \textit{retrempée}: vuelta a templar (como el acero)
+aux=en_las sources=fuentes vives=vivas
+@glosa vif, vive = \textit{vives}: vivas
+des=de_las inspirations=inspiraciones anciennes,=antiguas et=y que=que la=la musique=música du=del passé=pasado mieux=mejor
+connue=conocida
+@glosa connaître = \textit{connue}: conocida
+et=y enrichie=enriquecida
+@glosa enrichir = \textit{enrichie}: enriquecida
+des=con_los ressources=recursos
+@glosa ressource = \textit{ressources}: recursos
+légitimement=legítimamente acquises=adquiridos
+@glosa acquérir = \textit{acquises}: adquiridas
+que=que le=el présent=presente peut=puede lui=le offrir,=ofrecer doit=debe être=ser saluée=saludada
+@glosa saluer = \textit{saluée}: saludada, aclamada
+comme=como la=la vraie=verdadera musique=música de=de l’avenir.=el_porvenir
+@glosa avenir = porvenir, futuro
+@nota Paráfrasis: «…y que la música del pasado, mejor conocida y enriquecida con los recursos que el presente puede ofrecerle legítimamente, debe ser saludada como la verdadera música del porvenir».
+
+\textsc{Pour_ce_qui_est}=en_cuanto_a de la=la musique=música religieuse,=religiosa
+@nota \textit{pour ce qui est de} = en lo que se refiere a.
+disions-nous=decíamos
+@nota Inciso con inversión del sujeto, como \textit{dit-il} ‘dice él’: \textit{disions-nous plus haut} = «decíamos más arriba».
+plus_haut,=más_arriba le=el mouvement=movimiento de=de régénération=regeneración est=ha
+@pag 13 7
+heureusement=felizmente commencé.=comenzado Un=un souffle=soplo
+@glosa souffle = soplo, aliento
+de=de bon=buen augure=augurio
+@glosa augure = augurio, presagio
+s’est=se_ha emparé=apoderado
+@nota \textbf{\foreignlanguage{french}{emparé}}: \textit{s’emparer de} = apoderarse de
+@glosa s’emparer de = \textit{emparé}: apoderado
+des=de_los esprits=espíritus et=y les=los pousse=empuja
+@glosa pousser = \textit{pousse}: empuja
+à=a remonter=remontarse
+@nota \textbf{\foreignlanguage{french}{remonter}}: \textit{remonter aux sources} = volver a las fuentes
+@glosa remonter = remontarse
+aux=a_las sources=fuentes les_plus=más anciennes,=antiguas qui=que sont=son aussi=también les_plus=más pures.=puras L’impulsion=el_impulso
+nouvelle=nuevo donnée=dado aux=a_los fortes=sólidos études=estudios
+@glosa fortes études = estudios sólidos, serios
+par=por le=el savant=sabio et=y sage=prudente Pontife=Pontífice qui=que tient=sostiene actuellement=actualmente
+@glosa actuellement = actualmente, en la actualidad
+d’une=con_una main=mano si=tan ferme=firme le=el gouvernail=timón
+@glosa gouvernail = timón
+de=de l’Eglise,=la_Iglesia aura=tendrá pour=por résultat=resultado de réveiller=despertar
+@glosa réveiller = despertar
+davantage=más encore=todavía chez=en tous=todos le=el goût=gusto
+@glosa goût = gusto
+pour=por les=las choses=cosas anciennes=antiguas et=y traditionnelles=tradicionales : elle=ella devra=deberá
+@glosa devoir = \textit{devra}: deberá (futuro de \textit{devoir})
+par_conséquent=por_consiguiente
+@glosa par conséquent = por consiguiente
+profiter=favorecer à=a la=la cause=causa du=del chant=canto grégorien=gregoriano lui-même,=mismo du=del chant=canto
+grégorien=gregoriano tel_qu’il_est,=tal_como_es
+@glosa tel qu’il est = tal como es
+c’est-à-dire=es_decir tel_que=tal_como la=la science=ciencia nous=nos le=lo montre,=muestra tel_que=tal_como les=los monuments=monumentos
+@nota \textbf{\foreignlanguage{french}{monuments}}: aquí, las fuentes: manuscritos y documentos antiguos
+@glosa monument = \textit{monuments}: monumentos
+de=de la=la tradition=tradición nous=nos le=lo donnent.=dan
+
+@firma
+Abbaye=Abadía de=de Solesmes,=Solesmes en=en la=la fête=fiesta de=de saint=san Odon,=Odón 18=18
+Novembre=noviembre 1879.=1879
+
+@comentario León XIII, la «música del porvenir» y la fecha
+El «sabio y prudente Pontífice» es León XIII, elegido en 1878. Las
+\foreignlanguage{french}{\textit{fortes études}} aluden a su encíclica
+\foreignlanguage{latin}{\textit{Aeterni Patris}} (agosto de 1879), que
+promovía la restauración de la filosofía cristiana, en particular la de santo
+Tomás: por eso la p.\,3 empieza enumerando el arte, la literatura y «la
+filosofía cristiana». Pothier coloca la restauración del canto dentro de ese
+movimiento general de vuelta a las fuentes.
+
+\textit{Para investigar.} ¿La «verdadera música del porvenir» es una alusión
+deliberada a la \textit{Zukunftsmusik} de Wagner, la expresión de moda en los
+debates musicales de esos años? El texto no lo dice.
+
+\textit{Fecha.} San Odón, abad de Cluny, se celebra el 18 de noviembre en el
+calendario monástico. Durante siglos se le atribuyó un tratado musical, el
+\foreignlanguage{latin}{\textit{Dialogus de musica}}, atribución que la
+musicología actual rechaza. ¿Eligió Solesmes esa fecha a propósito? Tampoco
+lo sabemos. Y el Prefacio no va firmado: habla un «nosotros» colectivo.
+¿Lo escribió Pothier o lo firma la comunidad?
+@fin
+

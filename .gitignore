@@ -10,3 +10,4 @@ fuente/pothier-1880.pdf
 *.gtex
 *.glog
 tmp-gre/
+__pycache__/

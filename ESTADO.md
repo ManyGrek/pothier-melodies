@@ -4,36 +4,40 @@
 
 ## Resumen
 
-| Capítulo | Archivo | Págs. libro | Págs. PDF | Texto | Glosas | Comentarios | Ejemplos |
+Desde el 2026-12-07 la edición principal es **interlineal**: cada palabra de
+Pothier lleva debajo su traducción en contexto (elegido por el lector frente a
+las notas de vocabulario y a la versión paralela).
+
+| Capítulo | Fuente | Págs. libro | Págs. PDF | Texto | Ayudas | Comentarios | Ejemplos |
 |---|---|---|---|---|---|---|---|
-| Preliminares (portada, epígrafe, dedicatoria) | `capitulos/00-prefacio.tex` | — | 5–7 | cotejado | ayudas en recuadro | 2 | — |
-| Préface | `capitulos/00-prefacio.tex` | 3–7 (numeración propia) | 9–13 | cotejado | ✔ (glosario: 173 entradas) | 5 | no tiene |
+| Preliminares (portada, epígrafe, dedicatoria) | `capitulos/00-prefacio.txt` (bloque `@latex`) | — | 5–7 | cotejado | en recuadro | 2 | — |
+| Préface | `capitulos/00-prefacio.txt` | 3–7 (numeración propia) | 9–13 | cotejado | interlineal ✔ (1262 palabras), 48 notas, 175 `@glosa` (glosario: 173 entradas) | 5 | no tiene |
 | I. Excellence et caractère du chant liturgique | — | 1–… | 15–… | pendiente | | | |
 
-PDF compilado: `pdf/pothier-estudio.pdf` (18 págs.).
+PDF compilado: `pdf/pothier-estudio.pdf` (19 págs.).
 
-## Versiones experimentales (solo el Prefacio)
+## Formato de trabajo
 
-Pedidas el 2026-12-07 como prueba. **Se apartan de CLAUDE.md** («no traduzcas
-párrafos completos»): son PDF aparte y no sustituyen la edición de estudio.
-Falta decidir si se mantienen para los capítulos siguientes.
+- Fuente única por capítulo: `capitulos/NN-nombre.txt` (formato descrito en la
+  cabecera de `scripts/interlineal.py`): `frances=español` palabra por palabra,
+  y directivas `@pag`, `@man`, `@nota`, `@glosa`, `@comentario`, `@latex`, `@firma`.
+- `python3 scripts/interlineal.py` genera `capitulos/gen/NN-nombre.tex` y
+  `glosario.tex` (ambos **no se editan a mano**); avisa si una `@glosa` se repite
+  en un capítulo. Añadir la etiqueta de cada capítulo nuevo en `ETIQUETAS`.
+- Compilar todo: `python3 scripts/interlineal.py && latexmk`.
+- Las notas al pie ya no glosan vocabulario (está bajo cada palabra): solo
+  gramática, falsos amigos y paráfrasis de frases difíciles.
+- Al pasar el Prefacio al formato nuevo, un script de conversión comprobó que
+  el francés coincide letra por letra con la transcripción cotejada anterior.
 
-| Versión | PDF | Fuente |
-|---|---|---|
-| Paralela: francés / español en dos columnas | `pdf/pothier-estudio-paralela.pdf` (6 págs.) | `paralela.tex`, `versiones/prefacio-es.tex` |
-| Interlineal: cada palabra con su traducción debajo | `pdf/pothier-estudio-interlineal.pdf` (9 págs.) | `interlineal.tex`, `versiones/prefacio-interlineal.txt` |
+### Versión paralela (congelada)
 
-- El francés de ambas sale de `capitulos/00-prefacio.tex` (la edición principal).
-  `python3 scripts/versiones.py` genera `versiones/gen/*.tex` y **comprueba que el
-  francés del archivo interlineal coincide letra por letra** con el original (1262
-  palabras), y que la traducción paralela tiene el mismo número de párrafos.
-  Si se corrige el francés en el capítulo, hay que corregirlo también en
-  `prefacio-interlineal.txt`; el script lo detecta.
-- Las traducciones son del editor (traducción de trabajo, cercana al original).
-- Los comentarios en recuadro son los mismos en las tres versiones; las glosas
-  en nota al pie solo están en la edición de estudio.
-- Compilar todo: `python3 scripts/versiones.py && latexmk` (el `.latexmkrc`
-  compila `main.tex`, `paralela.tex` e `interlineal.tex`).
+`pdf/pothier-estudio-paralela.pdf` (6 págs.; fuente `paralela.tex`,
+`versiones/prefacio-es.tex`, `versiones/gen/prefacio-paralela.tex`):
+francés y traducción de trabajo en dos columnas, **solo para el Prefacio**,
+como muestra. No se hará para los capítulos siguientes ni se regenera; si se
+corrige el francés del Prefacio, esta versión no se actualiza. `latexmk` aún la
+compila.
 
 ## Equivalencia de páginas
 
@@ -51,9 +55,9 @@ Falta decidir si se mantienen para los capítulos siguientes.
 
 - El Prefacio está entero **en cursiva** en el original; se compone en redonda, y lo que el original pone en redonda (*fac simile*, *Credo*, *Gloria*, títulos de Gontier y Bonhomme) va con `\emph`.
 - Se conservan grafías de 1880: *rhythme*, *très-rares*, *non-seulement*, *Eglise* sin tilde, *Pie IX.* con punto.
-- p. 4, *Il eut fallu*: el original imprime *eut* sin circunflejo (hoy *eût*). Se transcribe tal cual; lo explica la glosa.
+- p. 4, *Il eut fallu*: el original imprime *eut* sin circunflejo (hoy *eût*). Se transcribe tal cual; lo explica una nota.
 - p. 4, *excite* (sin acento): es presente histórico, coherente con *soit posée*; no es errata.
-- p. 3 «la philosophie. la» y p. 4 «cution. dans»: el signo impreso parece un punto; por el sentido son comas y se transcriben como coma (comentado en el .tex).
+- p. 3 «la philosophie. la» y p. 4 «cution. dans»: el signo impreso parece un punto; por el sentido son comas y se transcriben como coma (comentado en la cabecera del .txt).
 - Dedicatoria (PDF 7): dos manchas de imprenta entre AFFULGET/UTIQUE y SPES/DE; no son letras.
 - p. 7: viñeta final con filacteria «Laus Deo», no reproducida.
 - No hay pasajes ilegibles (`\ilegible`).
@@ -75,8 +79,8 @@ Falta decidir si se mantienen para los capítulos siguientes.
 ## Notas técnicas
 
 - `scripts/setup.sh` instala también `fonts-texgyre` (Pagella y Heros, que no venían con TeX Live de Debian).
-- Compilar: `latexmk` (lee `.latexmkrc`: LuaLaTeX, `-shell-escape`, salida en `build/`).
+- Compilar: `python3 scripts/interlineal.py && latexmk` (`.latexmkrc`: LuaLaTeX, `-shell-escape`, salida en `build/`, compila `main.tex` y `paralela.tex`).
 - Gregorio 6.0.0: binario y `gregoriotex.sty` coinciden (probado con una partitura mínima). Ojo: `\gregorioscore{x}` sin opción **no** compila el .gabc; hay que usar `\gregorioscore[a]{x}` (así está en la macro `\revision`). Evitar que el nombre de la partitura coincida con un .tex.
-- Glosario: **no se edita a mano**. Se regenera con `python3 scripts/glosario.py` a partir de las `\glosa[lema]{palabra}{traducción}` de los capítulos; el script avisa si una palabra se glosa dos veces en un mismo capítulo. Añadir la etiqueta de cada capítulo nuevo en `ETIQUETAS`.
-- Notas al pie numeradas por página (`footmisc`, opción `perpage`).
+- Notas al pie numeradas por página (`footmisc`, opción `perpage`). En el texto interlineal la llamada va con `\ilnota` y el texto con `\footnotetext` (lo genera el script).
+- Queda un `Overfull \vbox` de 3,5 pt en la p. 5 (rutina de salida, por la profundidad de la última línea interlineal); no se ve en la página.
 - Facsímil de la portada en `facsimiles/portada.jpg` (carpeta añadida a la estructura de CLAUDE.md: no es un ejemplo musical).
