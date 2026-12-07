@@ -6,7 +6,8 @@ if kpsewhich gregoriotex.sty >/dev/null 2>&1 \
    && command -v gregorio >/dev/null 2>&1 \
    && command -v lualatex >/dev/null 2>&1 \
    && command -v latexmk >/dev/null 2>&1 \
-   && command -v pdftoppm >/dev/null 2>&1; then
+   && command -v pdftoppm >/dev/null 2>&1 \
+   && fc-list | grep -q 'TeX Gyre Pagella'; then
   echo "Dependencias ya instaladas."
 else
   SUDO=""
@@ -15,7 +16,7 @@ else
   $SUDO apt-get install -y --no-install-recommends \
     texlive-luatex texlive-music texlive-lang-french texlive-lang-spanish \
     texlive-latex-extra texlive-fonts-recommended latexmk \
-    poppler-utils python3-pil
+    fonts-texgyre poppler-utils python3-pil
 fi
 
 echo "gregorio: $(gregorio --version | head -1)"
