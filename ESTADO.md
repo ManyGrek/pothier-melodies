@@ -12,6 +12,29 @@
 
 PDF compilado: `pdf/pothier-estudio.pdf` (18 págs.).
 
+## Versiones experimentales (solo el Prefacio)
+
+Pedidas el 2026-12-07 como prueba. **Se apartan de CLAUDE.md** («no traduzcas
+párrafos completos»): son PDF aparte y no sustituyen la edición de estudio.
+Falta decidir si se mantienen para los capítulos siguientes.
+
+| Versión | PDF | Fuente |
+|---|---|---|
+| Paralela: francés / español en dos columnas | `pdf/pothier-estudio-paralela.pdf` (6 págs.) | `paralela.tex`, `versiones/prefacio-es.tex` |
+| Interlineal: cada palabra con su traducción debajo | `pdf/pothier-estudio-interlineal.pdf` (9 págs.) | `interlineal.tex`, `versiones/prefacio-interlineal.txt` |
+
+- El francés de ambas sale de `capitulos/00-prefacio.tex` (la edición principal).
+  `python3 scripts/versiones.py` genera `versiones/gen/*.tex` y **comprueba que el
+  francés del archivo interlineal coincide letra por letra** con el original (1262
+  palabras), y que la traducción paralela tiene el mismo número de párrafos.
+  Si se corrige el francés en el capítulo, hay que corregirlo también en
+  `prefacio-interlineal.txt`; el script lo detecta.
+- Las traducciones son del editor (traducción de trabajo, cercana al original).
+- Los comentarios en recuadro son los mismos en las tres versiones; las glosas
+  en nota al pie solo están en la edición de estudio.
+- Compilar todo: `python3 scripts/versiones.py && latexmk` (el `.latexmkrc`
+  compila `main.tex`, `paralela.tex` e `interlineal.tex`).
+
 ## Equivalencia de páginas
 
 - **Prefacio**: numeración propia 3–7 = PDF 9–13 (página impresa = PDF − 6). La p. 3 no lleva número impreso; el resto sí.

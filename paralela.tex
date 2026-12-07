@@ -1,0 +1,51 @@
+% paralela.tex — VERSIÓN EXPERIMENTAL: francés y traducción española en
+% columnas paralelas. El francés sale de capitulos/00-prefacio.tex (sin las
+% glosas); la traducción, de versiones/prefacio-es.tex.
+% Antes de compilar:  python3 scripts/versiones.py   y luego   latexmk paralela.tex
+\documentclass[11pt,a4paper,twoside,openany]{book}
+\input{preambulo}
+\usepackage{paracol}
+\setlength{\columnsep}{7mm}
+\setlength{\emergencystretch}{1.5em}
+\setlength{\columnseprule}{0.3pt}
+\colorlet{columnseprulecolor}{marcapag!60}
+
+% En columnas no hay margen: las manchettes van como encabezado del párrafo
+% y la página original como marca en el texto.
+\newcommand{\manchettecol}[1]{%
+  {\par\noindent\raggedright\footnotesize\itshape\color{black!80}#1\par}\smallskip}
+\RenewDocumentCommand{\pagorig}{o m}{%
+  \ifvmode\leavevmode\else\unskip\ \fi
+  {\scriptsize\sffamily\color{marcapag}[p.\,#2]}\ \ignorespaces}
+\newenvironment{espanol}{\begin{otherlanguage}{spanish}\color{ayuda}}{\end{otherlanguage}}
+
+\begin{document}
+\newgeometry{inner=17mm, outer=17mm, top=24mm, bottom=26mm,
+  marginparwidth=0mm, marginparsep=0mm, headsep=8mm}
+\setlength{\headwidth}{\textwidth}
+\pagestyle{empty}
+\begin{otherlanguage}{spanish}
+\begin{center}
+\vspace*{20mm}
+{\large Dom Joseph Pothier\par}\vspace{4mm}
+{\LARGE\foreignlanguage{french}{Les Mélodies grégoriennes}\par}\vspace{2mm}
+{\itshape\foreignlanguage{french}{d’après la tradition} (1880)\par}\vspace{10mm}
+{\large Versión paralela: francés y español\par}
+{\small\sffamily(prueba, solo el Prefacio)\par}
+\end{center}
+\vspace{12mm}
+\noindent A la izquierda, el texto de Pothier, idéntico al de la edición de
+estudio (sin las notas de vocabulario). A la derecha, en
+\textcolor{ayuda}{azul}, una \textbf{traducción de trabajo del editor}: sigue
+de cerca el francés, párrafo por párrafo, para ayudar a leerlo, y no es parte
+del libro. Las \foreignlanguage{french}{\textit{manchettes}} de Pothier
+(sus notas marginales) encabezan el párrafo al que acompañan, y
+\textsf{\textcolor{marcapag}{[p.\,4]}} marca dónde empieza cada página del
+original. Los recuadros de comentario son los mismos de la edición de
+estudio.
+\end{otherlanguage}
+\clearpage
+\pagestyle{fancy}
+\capitulo{Préface.}{Préface.}
+\input{versiones/gen/prefacio-paralela}
+\end{document}
