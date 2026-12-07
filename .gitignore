@@ -1,0 +1,12 @@
+build/
+fuente/pothier-1880.pdf
+*.aux
+*.log
+*.out
+*.toc
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.gtex
+*.glog
+tmp-gre/
